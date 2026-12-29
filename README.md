@@ -40,11 +40,3 @@ python -m http.server 8000
 
 Sau đó truy cập `http://localhost:8000`.
 
-## Cách đưa lên GitHub & bật GitHub Pages
-
-1. Tạo một repository mới trên [GitHub](https://github.com/new) (ví dụ: `book-bosomed-landing-page`).
-2. Tải toàn bộ các tệp và thư mục bên trong `book-bosomed-landing-page/` lên nhánh `main` (có thể kéo thả trực tiếp qua **Add file → Upload files** hoặc đẩy bằng Git/GitHub Desktop).
-3. Vào **Settings → Pages**:
-   - Tại **Source**, chọn **Deploy from a branch**.
-   - Chọn nhánh `main` và thư mục `/ (root)` rồi bấm **Save**.
-4. Chờ khoảng 1–2 phút, trang web sẽ hoạt động tại địa chỉ `https://<ten-github>.github.io/book-bosomed-landing-page/`.
