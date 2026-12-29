@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book - Bosomed — Cộng đồng yêu sách và văn chương: kết nối độc giả, giao lưu tác giả và khám phá các tác phẩm kinh điển.">
+    <title>Book - Bosomed | Cộng Đồng Yêu Sách &amp; Văn Chương</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/fontawesome/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="queries.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar" id="navbar" aria-label="Điều hướng chính">
+        <div class="container nav-inner">
+            <a href="#home" class="brand-logo" aria-label="Trang chủ Book - Bosomed">
+                <img src="img1/Bookbosome.logo.jpg" alt="Book - Bosomed Logo">
+            </a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about" class="nav-link">Tác giả</a></li>
+                <li><a href="#literary" class="nav-link">Tác phẩm</a></li>
+                <li><a href="#community" class="nav-link">Cộng đồng</a></li>
+                <li><a href="#product" class="nav-link">Gói đặc quyền</a></li>
+                <li><a href="#text" class="nav-link">Đánh giá</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Liên hệ</a></li>
+            </ul>
+
+            <button type="button" class="menu-toggle" id="menuToggle" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobileDrawer">
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+                <span class="menu-bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-overlay" id="mobileOverlay" hidden></div>
+    <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu di động" aria-hidden="true">
+        <div class="mobile-drawer-header">
+            <span class="mobile-brand-text">Book - Bosomed</span>
+            <button type="button" class="drawer-close" id="drawerClose" aria-label="Đóng menu">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+        <ul class="mobile-nav-list">
+            <li><a href="#home" class="mobile-nav-link">Trang chủ</a></li>
+            <li><a href="#about" class="mobile-nav-link">Giới thiệu &amp; Tác giả</a></li>
+            <li><a href="#literary" class="mobile-nav-link">Tác phẩm kinh điển</a></li>
+            <li><a href="#community" class="mobile-nav-link">Cộng đồng</a></li>
+            <li><a href="#product" class="mobile-nav-link">Gói đặc quyền</a></li>
+            <li><a href="#text" class="mobile-nav-link">Đánh giá độc giả</a></li>
+            <li><a href="#sponsor" class="mobile-nav-link">Đối tác tài trợ</a></li>
+            <li><a href="#contact" class="mobile-nav-link mobile-nav-cta">Liên hệ ngay</a></li>
+        </ul>
+    </aside>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="container hero-content">
+            <div class="hero-eyebrow">
+                <i class="fa-solid fa-book-open"></i>
+                <span>Không gian kết nối những tâm hồn yêu sách</span>
+            </div>
+            <h1>
+                Chào mừng đến với<br>
+                <span class="hero-highlight">Book - Bosomed</span>
+            </h1>
+            <p class="hero-tagline">Kết nối · Giao lưu · Thư giãn</p>
+            <p class="hero-description">
+                Nơi hội tụ những người yêu văn chương để trò chuyện, học hỏi, khám phá các tác phẩm kinh điển và đồng hành cùng những cây bút truyền cảm hứng.
+            </p>
+            <div class="hero-actions">
+                <a href="#product" class="btn btn-primary">
+                    <span>Tham gia cộng đồng</span>
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+                <a href="#literary" class="btn btn-outline">
+                    <i class="fa-solid fa-book"></i>
+                    <span>Khám phá tác phẩm</span>
+                </a>
+            </div>
+
+            <div class="hero-stats" aria-label="Thống kê cộng đồng">
+                <div class="stat-item">
+                    <strong>12.500+</strong>
+                    <span>Độc giả hoạt động</span>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <strong>350+</strong>
+                    <span>Tác phẩm chọn lọc</span>
+                </div>
+                <div class="stat-divider" aria-hidden="true"></div>
+                <div class="stat-item">
+                    <strong>60+</strong>
+                    <span>Tác giả &amp; Diễn giả</span>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Cuộn xuống phần giới thiệu">
+            <i class="fa-solid fa-chevron-down"></i>
+        </a>
+    </header>
+
+    <main>
+        <!-- About & Authors Section -->
+        <section class="section about-section" id="about">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Giới thiệu</span>
+                    <h2>Về Book - Bosomed</h2>
+                    <p class="section-lead">
+                        Bạn cần một không gian tinh tế để kết nối, giao lưu, học hỏi và trò chuyện về những cuốn sách hay? Book - Bosomed giúp bạn tiếp cận kho tàng văn học đa dạng và trải nghiệm đọc đầy chiều sâu.
+                    </p>
+                </div>
+
+                <div class="subsection-header reveal">
+                    <h3>Gương Mặt Tác Giả Tiêu Biểu</h3>
+                    <p>Những nhà văn kinh điển và đương đại truyền cảm hứng cho cộng đồng Book - Bosomed.</p>
+                </div>
+
+                <div class="authors-grid">
+                    <article class="author-card reveal" data-author="jane-austen" tabindex="0" role="button" aria-label="Xem thông tin tác giả Jane Austen">
+                        <div class="author-image-wrap">
+                            <img src="img1/tacgia001.jpg" alt="Chân dung nhà văn Jane Austen" loading="lazy">
+                            <span class="author-badge">Văn học Anh</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Jane Austen</h4>
+                            <p>Tiểu thuyết gia bậc thầy về xã hội và tình yêu thế kỷ XIX.</p>
+                            <span class="card-link">Xem tiểu sử <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+
+                    <article class="author-card reveal" data-author="mark-twain" tabindex="0" role="button" aria-label="Xem thông tin tác giả Mark Twain">
+                        <div class="author-image-wrap">
+                            <img src="img1/tacgia002.jpg" alt="Chân dung nhà văn Mark Twain" loading="lazy">
+                            <span class="author-badge">Văn học Mỹ</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Mark Twain</h4>
+                            <p>Cây bút châm biếm sắc sảo, cha đẻ của văn học hiện đại Mỹ.</p>
+                            <span class="card-link">Xem tiểu sử <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+
+                    <article class="author-card reveal" data-author="nguyen-du" tabindex="0" role="button" aria-label="Xem thông tin đại thi hào Nguyễn Du">
+                        <div class="author-image-wrap">
+                            <img src="img1/tacgia003.jpg" alt="Chân dung đại thi hào Nguyễn Du" loading="lazy">
+                            <span class="author-badge">Văn học Việt Nam</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Nguyễn Du</h4>
+                            <p>Đại thi hào dân tộc, Danh nhân văn hóa thế giới với kiệt tác Truyện Kiều.</p>
+                            <span class="card-link">Xem tiểu sử <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+
+                    <article class="author-card reveal" data-author="kim-thuy" tabindex="0" role="button" aria-label="Xem thông tin nhà văn Kim Thúy">
+                        <div class="author-image-wrap">
+                            <img src="img1/tacgia007.jpg" alt="Chân dung nhà văn Kim Thúy" loading="lazy">
+                            <span class="author-badge">Đương đại</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Kim Thúy</h4>
+                            <p>Nhà văn gốc Việt nổi tiếng tại Canada với lối viết giàu chất thơ.</p>
+                            <span class="card-link">Xem tiểu sử <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+
+                    <article class="author-card reveal" data-author="george-orwell" tabindex="0" role="button" aria-label="Xem thông tin nhà văn George Orwell">
+                        <div class="author-image-wrap">
+                            <img src="img1/tacgia005.jpg" alt="Chân dung nhà văn George Orwell" loading="lazy">
+                            <span class="author-badge">Chính luận</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>George Orwell</h4>
+                            <p>Tác giả của 1984 và Trại Súc Vật với tư duy phản biện vượt thời đại.</p>
+                            <span class="card-link">Xem tiểu sử <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+
+                    <article class="author-card author-card-more reveal" data-author="more-authors" tabindex="0" role="button" aria-label="Khám phá thêm tác giả trong cộng đồng">
+                        <div class="author-image-wrap">
+                            <img src="img1/tacgia00n.jpg" alt="Khám phá thêm nhiều tác giả khác" loading="lazy">
+                            <span class="author-badge">+50 tác giả</span>
+                        </div>
+                        <div class="author-info">
+                            <h4>Khám Phá Thêm</h4>
+                            <p>Leo Tolstoy, Virginia Woolf, Victor Hugo và nhiều cây bút tài hoa khác.</p>
+                            <span class="card-link">Xem danh sách <i class="fa-solid fa-arrow-right"></i></span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Literary Works Section -->
+        <section class="section literary-section" id="literary">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Tủ sách chọn lọc</span>
+                    <h2>Tác Phẩm Nổi Bật</h2>
+                    <p class="section-lead">
+                        Tuyển chọn những tác phẩm văn học nổi tiếng vang dội được độc giả cộng đồng Book - Bosomed thảo luận sôi nổi nhất.
+                    </p>
+                </div>
+
+                <div class="filter-bar reveal" role="tablist" aria-label="Lọc tác phẩm theo thể loại">
+                    <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Tất cả (6)</button>
+                    <button type="button" class="filter-btn" data-filter="vietnam" role="tab" aria-selected="false">Văn học Việt Nam</button>
+                    <button type="button" class="filter-btn" data-filter="classic" role="tab" aria-selected="false">Kinh điển phương Tây</button>
+                    <button type="button" class="filter-btn" data-filter="modern" role="tab" aria-selected="false">Đương đại &amp; Tâm lý</button>
+                </div>
+
+                <div class="books-grid" id="booksGrid">
+                    <article class="book-card reveal" data-category="classic">
+                        <div class="book-cover">
+                            <img src="img1/book001.jpg" alt="Bìa sách Pride and Prejudice" loading="lazy">
+                        </div>
+                        <div class="book-body">
+                            <div class="book-meta">
+                                <span class="book-tag">Kinh điển Anh</span>
+                                <span class="book-year">1813</span>
+                            </div>
+                            <h4>Pride and Prejudice</h4>
+                            <p class="book-excerpt">
+                                Tác phẩm nổi tiếng nhất của nhà văn Anh Jane Austen. Tiểu thuyết được sáng tác từ năm 1796 đến 1797 và xuất bản lần đầu năm 1813, khắc họa tinh tế tình yêu và định kiến xã hội.
+                            </p>
+                            <div class="book-footer">
+                                <cite class="book-author"><i class="fa-solid fa-feather-pointed"></i> Jane Austen</cite>
+                                <button type="button" class="btn-text book-detail-btn" data-book="pride">Chi tiết</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card reveal" data-category="vietnam">
+                        <div class="book-cover">
+                            <img src="img1/book002.jpg" alt="Bìa sách Truyện Kiều" loading="lazy">
+                        </div>
+                        <div class="book-body">
+                            <div class="book-meta">
+                                <span class="book-tag">Văn học Việt Nam</span>
+                                <span class="book-year">Thế kỷ XIX</span>
+                            </div>
+                            <h4>Truyện Kiều</h4>
+                            <p class="book-excerpt">
+                                Truyện thơ bất hủ của đại thi hào Nguyễn Du, kiệt tác đỉnh cao của văn học Việt Nam. Tác phẩm được viết bằng chữ Nôm theo thể lục bát với 3.254 câu thơ giàu giá trị nhân đạo.
+                            </p>
+                            <div class="book-footer">
+                                <cite class="book-author"><i class="fa-solid fa-feather-pointed"></i> Nguyễn Du</cite>
+                                <button type="button" class="btn-text book-detail-btn" data-book="kieu">Chi tiết</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card reveal" data-category="classic">
+                        <div class="book-cover">
+                            <img src="img1/book003.jpg" alt="Bìa sách War and Peace" loading="lazy">
+                        </div>
+                        <div class="book-body">
+                            <div class="book-meta">
+                                <span class="book-tag">Sử thi Nga</span>
+                                <span class="book-year">1869</span>
+                            </div>
+                            <h4>War and Peace</h4>
+                            <p class="book-excerpt">
+                                Lấy bối cảnh trong thời kỳ Chiến tranh Napoléon, tác phẩm hòa quyện câu chuyện hư cấu đầy cảm xúc về số phận con người cùng những chiêm nghiệm sâu sắc về lịch sử và triết học.
+                            </p>
+                            <div class="book-footer">
+                                <cite class="book-author"><i class="fa-solid fa-feather-pointed"></i> Leo Tolstoy</cite>
+                                <button type="button" class="btn-text book-detail-btn" data-book="war-peace">Chi tiết</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card reveal" data-category="modern">
+                        <div class="book-cover">
+                            <img src="img1/book004.jpg" alt="Bìa sách Mrs. Dalloway" loading="lazy">
+                        </div>
+                        <div class="book-body">
+                            <div class="book-meta">
+                                <span class="book-tag">Hiện đại chủ nghĩa</span>
+                                <span class="book-year">1925</span>
+                            </div>
+                            <h4>Mrs. Dalloway</h4>
+                            <p class="book-excerpt">
+                                Khắc họa trọn vẹn một ngày trong cuộc đời Clarissa Dalloway — người phụ nữ thuộc tầng lớp thượng lưu tại London sau Thế chiến thứ nhất qua dòng ý thức tinh tế.
+                            </p>
+                            <div class="book-footer">
+                                <cite class="book-author"><i class="fa-solid fa-feather-pointed"></i> Virginia Woolf</cite>
+                                <button type="button" class="btn-text book-detail-btn" data-book="dalloway">Chi tiết</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card reveal" data-category="vietnam modern">
+                        <div class="book-cover">
+                            <img src="img1/book005.jpg" alt="Bìa sách Ru" loading="lazy">
+                        </div>
+                        <div class="book-body">
+                            <div class="book-meta">
+                                <span class="book-tag">Văn học Đương đại</span>
+                                <span class="book-year">2009</span>
+                            </div>
+                            <h4>Ru</h4>
+                            <p class="book-excerpt">
+                                Cuốn tiểu thuyết đầy chất thơ kể về hành trình của Nguyễn An Tịnh — sinh ra tại Sài Gòn năm 1968, cùng gia đình di cư sang Canada và tìm thấy ánh sáng mới giữa những biến động.
+                            </p>
+                            <div class="book-footer">
+                                <cite class="book-author"><i class="fa-solid fa-feather-pointed"></i> Kim Thúy</cite>
+                                <button type="button" class="btn-text book-detail-btn" data-book="ru">Chi tiết</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="book-card reveal" data-category="classic">
+                        <div class="book-cover">
+                            <img src="img1/book006.jpg" alt="Bìa sách The Adventures of Tom Sawyer" loading="lazy">
+                        </div>
+                        <div class="book-body">
+                            <div class="book-meta">
+                                <span class="book-tag">Phiêu lưu Mỹ</span>
+                                <span class="book-year">1876</span>
+                            </div>
+                            <h4>The Adventures of Tom Sawyer</h4>
+                            <p class="book-excerpt">
+                                Kể về tuổi thơ nghịch ngợm và dũng cảm của cậu bé Tom lớn lên bên dòng sông Mississippi vào thập niên 1840 tại thị trấn St. Petersburg đầy ký ức.
+                            </p>
+                            <div class="book-footer">
+                                <cite class="book-author"><i class="fa-solid fa-feather-pointed"></i> Mark Twain</cite>
+                                <button type="button" class="btn-text book-detail-btn" data-book="tom-sawyer">Chi tiết</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <p class="books-note reveal">Và hàng trăm tác phẩm giá trị khác đang được cập nhật mỗi tuần trong thư viện thành viên.</p>
+            </div>
+        </section>
+
+        <!-- Community Pillars Section -->
+        <section class="section community-section" id="community">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Giá trị cốt lõi</span>
+                    <h2>Cộng Đồng Book - Bosomed</h2>
+                    <p class="section-lead">
+                        Bốn trụ cột tạo nên một không gian đọc văn minh, cởi mở và đầy cảm hứng cho mọi thành viên.
+                    </p>
+                </div>
+
+                <div class="community-grid">
+                    <div class="community-card reveal">
+                        <div class="icon-badge">
+                            <i class="fa-solid fa-seedling"></i>
+                        </div>
+                        <h4>Phát Triển</h4>
+                        <p>
+                            Nơi bạn và các thành viên cùng đóng góp ý tưởng, chia sẻ cảm nhận đọc sách để xây dựng cộng đồng ngày càng lớn mạnh và vững chắc.
+                        </p>
+                    </div>
+
+                    <div class="community-card reveal">
+                        <div class="icon-badge">
+                            <i class="fa-solid fa-comments"></i>
+                        </div>
+                        <h4>Giao Lưu</h4>
+                        <p>
+                            Không chỉ dừng lại ở việc tìm kiếm tác phẩm hay, bạn còn có thể trực tiếp gặp gỡ, thảo luận với những độc giả đồng điệu và cả các tác giả.
+                        </p>
+                    </div>
+
+                    <div class="community-card reveal">
+                        <div class="icon-badge">
+                            <i class="fa-solid fa-mug-hot"></i>
+                        </div>
+                        <h4>Thư Giãn</h4>
+                        <p>
+                            Tìm về một góc bình yên để ngả lưng, thả lỏng tâm trí sau những áp lực thường nhật. Hãy đến với Book - Bosomed để tận hưởng nghệ thuật và thư giãn.
+                        </p>
+                    </div>
+
+                    <div class="community-card reveal">
+                        <div class="icon-badge">
+                            <i class="fa-solid fa-heart-pulse"></i>
+                        </div>
+                        <h4>Kết Nối</h4>
+                        <p>
+                            Cầu nối gắn kết những tâm hồn đang đi tìm sự đồng cảm, giúp mỗi người tìm lại bản sắc và niềm vui nguyên bản qua từng trang sách.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Membership Pricing Section -->
+        <section class="section product-section" id="product">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Thành viên</span>
+                    <h2>Gói Đặc Quyền</h2>
+                    <p class="section-lead">
+                        Lựa chọn gói thành viên phù hợp để mở khóa kho sách chuyên sâu, sự kiện giao lưu và các quyền lợi độc quyền.
+                    </p>
+
+                    <div class="billing-toggle" role="group" aria-label="Chọn chu kỳ thanh toán">
+                        <button type="button" class="billing-btn active" data-billing="monthly">Theo tháng</button>
+                        <button type="button" class="billing-btn" data-billing="yearly">
+                            Theo năm <span class="save-badge">Tiết kiệm 20%</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="pricing-grid">
+                    <article class="pricing-card reveal">
+                        <div class="pricing-top">
+                            <h3>Gói Tiềm Năng</h3>
+                            <p class="pricing-desc">Dành cho độc giả mới bắt đầu đồng hành cùng cộng đồng.</p>
+                            <div class="pricing-price">
+                                <span class="currency">$</span>
+                                <span class="amount" data-monthly="1.99" data-yearly="1.59">1.99</span>
+                                <span class="period">/ tháng</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i><span>Đóng góp phát triển tủ sách cộng đồng</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Cơ hội sở hữu ấn bản tác phẩm độc quyền</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Tham gia câu lạc bộ đọc sách hàng tuần</span></li>
+                        </ul>
+                        <button type="button" class="btn btn-secondary pricing-select-btn" data-plan="Gói Tiềm Năng ($1.99/tháng)">Chọn gói này</button>
+                    </article>
+
+                    <article class="pricing-card pricing-featured reveal">
+                        <span class="popular-tag">Phổ biến nhất</span>
+                        <div class="pricing-top">
+                            <h3>Gói Thân Thiết</h3>
+                            <p class="pricing-desc">Trải nghiệm sâu sắc hơn cùng đặc quyền đọc sớm và giao lưu.</p>
+                            <div class="pricing-price">
+                                <span class="currency">$</span>
+                                <span class="amount" data-monthly="5.99" data-yearly="4.79">5.99</span>
+                                <span class="period">/ tháng</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i><span>Tất cả quyền lợi của Gói Tiềm Năng</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Được đọc trước bản thảo tác phẩm sắp ra mắt</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Tham gia phiên đấu giá ý tưởng &amp; ấn bản ký tặng</span></li>
+                        </ul>
+                        <button type="button" class="btn btn-primary pricing-select-btn" data-plan="Gói Thân Thiết ($5.99/tháng)">Đăng ký ngay</button>
+                    </article>
+
+                    <article class="pricing-card reveal">
+                        <div class="pricing-top">
+                            <h3>Gói Phát Triển</h3>
+                            <p class="pricing-desc">Dành cho nhà bảo trợ văn hóa và người muốn đồng hành trực tiếp.</p>
+                            <div class="pricing-price">
+                                <span class="currency">$</span>
+                                <span class="amount" data-monthly="14.99" data-yearly="11.99">14.99</span>
+                                <span class="period">/ tháng</span>
+                            </div>
+                        </div>
+                        <ul class="pricing-features">
+                            <li><i class="fa-solid fa-check"></i><span>Tất cả quyền lợi của Gói Thân Thiết</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Quyền biểu quyết định hướng sự kiện cộng đồng</span></li>
+                            <li><i class="fa-solid fa-check"></i><span>Tham gia nhóm giao lưu trực tiếp cùng các Tác Giả</span></li>
+                        </ul>
+                        <button type="button" class="btn btn-secondary pricing-select-btn" data-plan="Gói Phát Triển ($14.99/tháng)">Chọn gói này</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section testimonials-section" id="text">
+            <div class="section-dark-overlay" aria-hidden="true"></div>
+            <div class="container relative-z">
+                <div class="section-header section-header-light reveal">
+                    <span class="section-kicker">Cảm nhận thực tế</span>
+                    <h2>Chứng Thực Từ Độc Giả</h2>
+                    <p class="section-lead">
+                        Những chia sẻ chân thành từ các thành viên đã gắn bó cùng Book - Bosomed.
+                    </p>
+                </div>
+
+                <div class="testimonials-grid">
+                    <figure class="testimonial-card reveal">
+                        <div class="stars" aria-label="Đánh giá 5 trên 5 sao">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <blockquote>
+                            “Thật sự rất tuyệt vời. Từ khi biết đến Book - Bosomed, tôi đã học hỏi thêm nhiều góc nhìn mới và tìm được những người bạn chung niềm đam mê đọc sách.”
+                        </blockquote>
+                        <figcaption class="testimonial-author">
+                            <img src="img1/coment01.jpg" alt="Ảnh đại diện Nguyễn Hoàng Minh" loading="lazy">
+                            <div>
+                                <strong>Nguyễn Hoàng Minh</strong>
+                                <span>Độc giả Văn học Cổ điển</span>
+                            </div>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card reveal">
+                        <div class="stars" aria-label="Đánh giá 5 trên 5 sao">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <blockquote>
+                            “Nếu bạn đang tìm một không gian thảo luận sâu sắc, tôn trọng tri thức và tràn đầy cảm hứng sáng tạo, tôi tin chắc bạn sẽ không thất vọng khi trở thành một phần của cộng đồng.”
+                        </blockquote>
+                        <figcaption class="testimonial-author">
+                            <img src="img1/coment02.jpg" alt="Ảnh đại diện Trần Quốc Bảo" loading="lazy">
+                            <div>
+                                <strong>Trần Quốc Bảo</strong>
+                                <span>Biên tập viên Độc lập</span>
+                            </div>
+                        </figcaption>
+                    </figure>
+
+                    <figure class="testimonial-card reveal">
+                        <div class="stars" aria-label="Đánh giá 5 trên 5 sao">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <blockquote>
+                            “Tôi mới tham gia cộng đồng gần đây nhưng đã có cơ hội lắng nghe và giao lưu trực tiếp với nhiều tác giả mình yêu thích. Không khí ở đây thực sự ấm áp.”
+                        </blockquote>
+                        <figcaption class="testimonial-author">
+                            <img src="img1/coment03.jpg" alt="Ảnh đại diện Lê Đức Anh" loading="lazy">
+                            <div>
+                                <strong>Lê Đức Anh</strong>
+                                <span>Thành viên CLB Đọc sách</span>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sponsors Section -->
+        <section class="section sponsors-section" id="sponsor">
+            <div class="container">
+                <div class="section-header reveal">
+                    <span class="section-kicker">Đồng hành xuất bản</span>
+                    <h2>Đối Tác &amp; Nhà Tài Trợ</h2>
+                    <p class="section-lead">
+                        Các nhà xuất bản uy tín truyền cảm hứng và đồng hành cùng hành trình lan tỏa văn hóa đọc.
+                    </p>
+                </div>
+
+                <ul class="sponsors-grid">
+                    <li class="sponsor-card reveal">
+                        <div class="sponsor-logo-box">
+                            <img src="img1/sponsor001.jpg" alt="Logo Penguin Random House" loading="lazy">
+                        </div>
+                        <span>Penguin Random House</span>
+                    </li>
+                    <li class="sponsor-card reveal">
+                        <div class="sponsor-logo-box">
+                            <img src="img1/sponsor002.jpg" alt="Logo Hachette Livre" loading="lazy">
+                        </div>
+                        <span>Hachette Livre</span>
+                    </li>
+                    <li class="sponsor-card reveal">
+                        <div class="sponsor-logo-box">
+                            <img src="img1/sponsor003.jpg" alt="Logo HarperCollins" loading="lazy">
+                        </div>
+                        <span>HarperCollins</span>
+                    </li>
+                    <li class="sponsor-card reveal">
+                        <div class="sponsor-logo-box">
+                            <img src="img1/sponsor004.jpg" alt="Logo Simon &amp; Schuster" loading="lazy">
+                        </div>
+                        <span>Simon &amp; Schuster</span>
+                    </li>
+                    <li class="sponsor-card reveal">
+                        <div class="sponsor-logo-box">
+                            <img src="img1/sponsor005.jpg" alt="Logo Macmillan Publishers" loading="lazy">
+                        </div>
+                        <span>Macmillan Publishers</span>
+                    </li>
+                    <li class="sponsor-card reveal">
+                        <div class="sponsor-logo-box">
+                            <img src="img1/sponsor006.jpg" alt="Logo Scholastic Corporation" loading="lazy">
+                        </div>
+                        <span>Scholastic Corporation</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section contact-section" id="contact">
+            <div class="contact-overlay" aria-hidden="true"></div>
+            <div class="container relative-z">
+                <div class="contact-layout">
+                    <div class="contact-info reveal">
+                        <span class="section-kicker">Kết nối với chúng tôi</span>
+                        <h2>Liên Hệ Book - Bosomed</h2>
+                        <p class="contact-desc">
+                            Bạn có câu hỏi về gói thành viên, muốn đề xuất cuốn sách mới hay đăng ký hợp tác? Hãy để lại lời nhắn, đội ngũ của chúng tôi sẽ phản hồi trong vòng 24 giờ.
+                        </p>
+
+                        <ul class="contact-details">
+                            <li>
+                                <span class="contact-icon"><i class="fa-solid fa-location-dot"></i></span>
+                                <div>
+                                    <strong>Địa chỉ</strong>
+                                    <span>331 Quốc lộ 1A, An Phú Đông, Quận 12, TP. Hồ Chí Minh</span>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="contact-icon"><i class="fa-solid fa-envelope"></i></span>
+                                <div>
+                                    <strong>Email</strong>
+                                    <a href="mailto:contact@bookbosomed.vn">contact@bookbosomed.vn</a>
+                                </div>
+                            </li>
+                            <li>
+                                <span class="contact-icon"><i class="fa-solid fa-phone"></i></span>
+                                <div>
+                                    <strong>Hotline</strong>
+                                    <a href="tel:0398765432">0398 765 432</a>
+                                </div>
+                            </li>
+                        </ul>
+
+                        <div class="social-wrap">
+                            <span>Theo dõi cộng đồng:</span>
+                            <ul class="social-icons">
+                                <li><a href="#contact" aria-label="Facebook Book - Bosomed"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                <li><a href="#contact" aria-label="X Twitter Book - Bosomed"><i class="fa-brands fa-twitter"></i></a></li>
+                                <li><a href="#contact" aria-label="Instagram Book - Bosomed"><i class="fa-brands fa-instagram"></i></a></li>
+                                <li><a href="#contact" aria-label="YouTube Book - Bosomed"><i class="fa-brands fa-youtube"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-card reveal">
+                        <h3>Gửi Tin Nhắn</h3>
+                        <form id="contactForm" novalidate>
+                            <div class="form-group">
+                                <label for="fullName">Họ và tên <span class="required">*</span></label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Ví dụ: Nguyễn Minh Anh" required>
+                                <small class="field-error" id="fullNameError"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email <span class="required">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="ban@example.com" required>
+                                <small class="field-error" id="emailError"></small>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="topic">Chủ đề quan tâm</label>
+                                <select id="topic" name="topic">
+                                    <option value="Tư vấn chung">Tư vấn chung về cộng đồng</option>
+                                    <option value="Gói Tiềm Năng ($1.99/tháng)">Đăng ký Gói Tiềm Năng</option>
+                                    <option value="Gói Thân Thiết ($5.99/tháng)">Đăng ký Gói Thân Thiết</option>
+                                    <option value="Gói Phát Triển ($14.99/tháng)">Đăng ký Gói Phát Triển</option>
+                                    <option value="Hợp tác tác giả / xuất bản">Hợp tác tác giả / nhà xuất bản</option>
+                                </select>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="message">Tin nhắn <span class="required">*</span></label>
+                                <textarea id="message" name="message" rows="4" placeholder="Nhập nội dung bạn muốn chia sẻ hoặc hỏi đáp..." required></textarea>
+                                <small class="field-error" id="messageError"></small>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <i class="fa-solid fa-paper-plane"></i>
+                                <span>Gửi tin nhắn</span>
+                            </button>
+
+                            <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#home" class="footer-logo">
+                    <img src="img1/Bookbosome.logo.jpg" alt="Book - Bosomed">
+                </a>
+                <p>Không gian kết nối độc giả, lan tỏa tri thức và nuôi dưỡng tình yêu văn chương mỗi ngày.</p>
+            </div>
+
+            <div class="footer-links-group">
+                <h4>Khám phá</h4>
+                <ul>
+                    <li><a href="#about">Giới thiệu &amp; Tác giả</a></li>
+                    <li><a href="#literary">Tác phẩm nổi bật</a></li>
+                    <li><a href="#community">Cộng đồng</a></li>
+                    <li><a href="#product">Gói đặc quyền</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-group">
+                <h4>Thông tin</h4>
+                <ul>
+                    <li><a href="#text">Đánh giá độc giả</a></li>
+                    <li><a href="#sponsor">Đối tác tài trợ</a></li>
+                    <li><a href="#contact">Liên hệ hỗ trợ</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>Copyright &copy; 2026 Book - Bosomed Team. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top button -->
+    <button type="button" class="back-to-top" id="backToTop" aria-label="Quay lại đầu trang">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Reusable Info Modal (Authors & Books) -->
+    <div class="modal-backdrop" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+        <div class="modal-dialog">
+            <button type="button" class="modal-close" id="modalClose" aria-label="Đóng hộp thoại">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-media" id="modalMedia"></div>
+            <div class="modal-content">
+                <span class="modal-kicker" id="modalKicker"></span>
+                <h3 id="modalTitle"></h3>
+                <p id="modalBody"></p>
+                <div class="modal-highlights" id="modalHighlights"></div>
+                <div class="modal-actions">
+                    <a href="#contact" class="btn btn-primary" id="modalActionBtn">Thảo luận trong cộng đồng</a>
+                    <button type="button" class="btn btn-secondary" id="modalCloseBtn">Đóng</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
